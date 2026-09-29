@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FitBuddy - Fitness Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>💪 FitBuddy</h1>
+    <p>Your Personal Fitness Companion</p>
+</header>
+
+<div class="container">
+
+    <section class="welcome">
+        <h2>Welcome to FitBuddy!</h2>
+        <p>Track your daily fitness activities easily.</p>
+    </section>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🏃 Workout</h3>
+            <p id="workout">0 minutes</p>
+            <button onclick="addWorkout()">Add 10 Minutes</button>
+        </div>
+
+        <div class="card">
+            <h3>💧 Water Intake</h3>
+            <p id="water">0 glasses</p>
+            <button onclick="addWater()">Add 1 Glass</button>
+        </div>
+
+        <div class="card">
+            <h3>🔥 Calories</h3>
+            <p id="calories">0 kcal</p>
+            <button onclick="addCalories()">Add 50 kcal</button>
+        </div>
+
+    </div>
+
+    <section class="progress">
+        <h2>Daily Progress</h2>
+
+        <p>Workout Progress</p>
+        <div class="bar">
+            <div id="workoutBar"></div>
+        </div>
+
+        <p>Water Progress</p>
+        <div class="bar">
+            <div id="waterBar"></div>
+        </div>
+    </section>
+
+    <section class="timer">
+        <h2>⏱️ Workout Timer</h2>
+        <h1 id="timer">00:00</h1>
+
+        <button onclick="startTimer()">Start</button>
+        <button onclick="stopTimer()">Stop</button>
+        <button onclick="resetTimer()">Reset</button>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 FitBuddy | Mini Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
